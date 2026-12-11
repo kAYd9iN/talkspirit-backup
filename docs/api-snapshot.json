@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-16T14:05:40Z",
+  "generated": "2026-12-11T22:31:24Z",
   "sources": {
     "openapi": {
       "url": "partner-api.talkspirit.com/v1/openapi.json",
-      "version": "0.85.1"
+      "version": "0.87.1"
     }
   },
   "endpoints": {
@@ -292,6 +292,7 @@
         "id",
         "meeting_id",
         "order_position",
+        "owner_id",
         "presenter_id",
         "source_tension_id",
         "status",
